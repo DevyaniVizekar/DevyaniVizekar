@@ -114,6 +114,7 @@ I enjoy turning ideas into interactive digital experiences and continuously impr
 
 ## 💼 Featured Projects
 
+
 ## 🧴 SOYUNÉ - Korean Skincare E-Commerce Website
 
 A premium Korean skincare e-commerce website built with React.js, featuring curated skincare collections, product showcases, smart product discovery, wishlist, shopping bag interface and an elegant, responsive user experience inspired by K-beauty.

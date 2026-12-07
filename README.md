@@ -114,8 +114,28 @@ I enjoy turning ideas into interactive digital experiences and continuously impr
 
 ## 💼 Featured Projects
 
+## 🧴 SOYUNÉ - Korean Skincare E-Commerce Website
 
-## 💬 Lunara — Real-Time Chat Application
+A premium Korean skincare e-commerce website built with React.js, featuring curated skincare collections, product showcases, smart product discovery, wishlist, shopping bag interface and an elegant, responsive user experience inspired by K-beauty.
+
+### ✨ Highlights
+
+- 🌸 Premium skincare storefront with elegant UI and responsive layouts
+- 🧴 Curated skincare collections including Hydration, Brightening, Skin Barrier, and Acne & Blemishes
+- 🔍 Product discovery with category filters, search, price filters, and sorting
+- ⭐ Product showcases featuring images, descriptions, pricing, and ratings
+- ❤️ Wishlist functionality to save favourite skincare products
+- 🛍️ Interactive shopping bag interface
+- 📖 Editorial skincare journal with beauty guides and skincare insights
+- 📱 Responsive design with a premium Korean beauty aesthetic
+
+### 🛠️ Tech Stack
+
+`React.js` `JavaScript (ES6+)` `HTML5` `CSS3` `Vite`
+
+---
+
+## 💬 Lunara - Real-Time Chat Application
 
 A full-stack real-time chat application built with React.js and Firebase, featuring secure authentication, instant messaging, image sharing and responsive UI.
 
@@ -135,7 +155,7 @@ A full-stack real-time chat application built with React.js and Firebase, featur
 
 ---
 
-## ✈️ Wanderly AI — AI-Powered Personal Travel Assistant
+## ✈️ Wanderly AI - AI-Powered Personal Travel Assistant
 
 A full-stack AI-powered travel planning application that helps users discover destinations and generate personalized day-wise travel itineraries based on their preferences.
 
@@ -159,57 +179,6 @@ Wanderly AI uses **Llama 3.3 70B through Groq** to understand travel requirement
 ### 🛠️ Tech Stack
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Shadcn UI` `Convex` `Groq` `Llama 3.3` `Mapbox` `Google Places API` `Clerk` `Arcjet`
-
----
-
-## 🛒 React E-Commerce Website
-
-A modern responsive e-commerce application built with React.js featuring product listings, product details, category navigation, shopping cart functionality and client-side routing.
-
-### ✨ Highlights
-
-- 🛍️ Product listing and product detail pages
-- 🛒 Shopping cart functionality
-- 🗂️ Category-based product navigation
-- ⚛️ Reusable React components
-- 🧩 Organized component architecture
-- 🔄 Client-side routing
-- 📱 Responsive UI
-- 🎯 Focus on clean and user-friendly design
-
-### 🛠️ Tech Stack
-
-`React.js` `JavaScript` `HTML5` `CSS3` `React Router DOM` `Vite`
-
----
-<!--
-### 🛒 Amazon Clone
-A responsive Amazon-inspired homepage built with HTML and CSS, focusing on pixel-perfect UI, clean layouts, and modern responsive web design principles.
-
-**Highlights**
-- 🎨 Pixel-perfect Amazon UI
-- 📱 Mobile-friendly responsive design
-- 🧩 Clean and reusable structure
-- 💻 Built with semantic HTML & CSS
-
----
-
-### 🧮 React Calculator
-A fully functional calculator application developed with React, demonstrating efficient state management, reusable components, and responsive UI development.
-
-**Highlights**
-- ➕ Complete arithmetic operations
-- ⚛️ React Hooks for state management
-- ♻️ Reusable component architecture
-- 📱 Responsive across devices
-- 🎯 Clean and maintainable code
-
-**Features**
-
-- Basic arithmetic operations
-- Responsive UI
-- Component-based architecture
-- CSS Modules
 
 -->
 

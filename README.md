@@ -181,24 +181,6 @@ Wanderly AI uses **Llama 3.3 70B through Groq** to understand travel requirement
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Shadcn UI` `Convex` `Groq` `Llama 3.3` `Mapbox` `Google Places API` `Clerk` `Arcjet`
 
--->
-
-# 🌱 Currently Learning
-
-- Advanced React.js
-- Next.js
-- TypeScript
-- REST API Integration
-- Modern Frontend Architecture
-- Full-Stack Development
-- AI-powered web applications
-
----
-
-## 🎯 Career Goal
-
-To become a skilled Frontend Developer building scalable, accessible and user-centric web applications while continuously learning modern technologies.
-
 ---
 
 ## 📫 Connect With Me
